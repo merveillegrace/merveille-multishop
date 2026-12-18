@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <title>Contact – Merveille MultiShop</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Merveille MultiShop : bébés et enfants, maison et décoration, fournitures scolaires et bureau, santé et bien-être."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/all.min.js"></script>
+    <link rel="stylesheet" href="css/base.css" />
+  </head>
+  <body>
+    <header>
+      <div class="bar">
+        <a class="logo" href="index.html"
+          ><i class="fa-solid fa-gem"></i> Merveille MultiShop</a
+        >
+        <nav>
+          <a href="index.html">Accueil</a><a href="boutique.html">Boutique</a
+          ><a href="fonctionnalites.html">Fonctionnalités</a
+          ><a href="inscription.html">Inscription</a
+          ><a href="contact.html" class="on">Contact</a>
+        </nav>
+        <a class="cartbtn" href="boutique.html?panier=1" aria-label="Panier"
+          ><i class="fa-solid fa-bag-shopping"></i><b id="cn">0</b></a
+        >
+      </div>
+    </header>
+    <main>
+      <section>
+        <h2 class="rv">Contactez-nous</h2>
+        <p class="sub rv">
+          Une question sur un produit ou une commande ? Écrivez-nous.
+        </p>
+        <div class="panel rv">
+          <div class="slot banner">
+            <img
+              src="images/images/contact.jpg"
+              alt="Bannière contact"
+              onerror="this.style.display = 'none'"
+            /><span class="ph"
+              ><i class="fa-solid fa-image"></i>Bannière contact<small
+                >images/contact-banniere.jpg</small
+              ></span
+            >
+          </div>
+          <form class="f">
+            <label>Nom</label><input required /> <label>Email</label
+            ><input type="email" required /> <label>Sujet</label><input />
+            <label>Message</label><textarea rows="5" required></textarea>
+            <div class="row">
+              <button class="btn" type="submit">
+                <i class="fa-solid fa-paper-plane"></i> Envoyer
+              </button>
+            </div>
+            <div class="ok">
+              <i class="fa-solid fa-circle-check"></i> Message envoyé, nous vous
+              répondons très vite.
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer>
+      © 2026 Merveille MultiShop · Bébés &amp; enfants · Maison · Scolaire &amp;
+      bureau · Bien-être
+    </footer>
+    <a class="wa" href="contact.html" aria-label="Contact"
+      ><i class="fa-brands fa-whatsapp"></i
+    ></a>
+    <script src="js/main.js"></script>
+  </body>
+</html>

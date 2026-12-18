@@ -1,0 +1,27 @@
+LISTE DES IMAGES A AJOUTER (dossier images/)
+Formats: .jpg conseillé. Gardez le même nom, ou changez le chemin dans le HTML / js/boutique.js.
+
+images/categorie-bebe.jpg  ->  Image Bébés et enfants
+images/categorie-maison.jpg  ->  Image Maison et décoration
+images/categorie-ecole.jpg  ->  Image Fournitures scolaires et bureau
+images/categorie-sante.jpg  ->  Image Santé et bien-être
+images/accueil-hero.jpg  ->  Photo principale
+images/fonction-catalogue.jpg  ->  Image Catalogue par catégories
+images/fonction-panier.jpg  ->  Image Panier et commande simplifiée
+images/fonction-inscription.jpg  ->  Image Page d’inscription
+images/fonction-contact.jpg  ->  Image Contact et appel à l’action
+images/fonction-mobile.jpg  ->  Image Design adaptatif et animé
+images/inscription-banniere.jpg  ->  Bannière inscription
+images/contact-banniere.jpg  ->  Bannière contact
+images/produits/bebe-1.jpg  ->  Produit bebe-1
+images/produits/bebe-2.jpg  ->  Produit bebe-2
+images/produits/bebe-3.jpg  ->  Produit bebe-3
+images/produits/maison-1.jpg  ->  Produit maison-1
+images/produits/maison-2.jpg  ->  Produit maison-2
+images/produits/maison-3.jpg  ->  Produit maison-3
+images/produits/ecole-1.jpg  ->  Produit ecole-1
+images/produits/ecole-2.jpg  ->  Produit ecole-2
+images/produits/ecole-3.jpg  ->  Produit ecole-3
+images/produits/sante-1.jpg  ->  Produit sante-1
+images/produits/sante-2.jpg  ->  Produit sante-2
+images/produits/sante-3.jpg  ->  Produit sante-3

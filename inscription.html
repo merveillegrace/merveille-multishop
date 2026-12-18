@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <title>Inscription – Merveille MultiShop</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Merveille MultiShop : bébés et enfants, maison et décoration, fournitures scolaires et bureau, santé et bien-être."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/all.min.js"></script>
+    <link rel="stylesheet" href="css/base.css" />
+  </head>
+  <body>
+    <header>
+      <div class="bar">
+        <a class="logo" href="index.html"
+          ><i class="fa-solid fa-gem"></i> Merveille MultiShop</a
+        >
+        <nav>
+          <a href="index.html">Accueil</a><a href="boutique.html">Boutique</a
+          ><a href="fonctionnalites.html">Fonctionnalités</a
+          ><a href="inscription.html" class="on">Inscription</a
+          ><a href="contact.html">Contact</a>
+        </nav>
+        <a class="cartbtn" href="boutique.html?panier=1" aria-label="Panier"
+          ><i class="fa-solid fa-bag-shopping"></i><b id="cn">0</b></a
+        >
+      </div>
+    </header>
+    <main>
+      <section>
+        <h2 class="rv">Rejoignez Merveille MultiShop</h2>
+        <p class="sub rv">
+          Inscrivez-vous pour recevoir nos offres exclusives et une remise de
+          bienvenue.
+        </p>
+        <div class="panel rv">
+          <div class="slot banner">
+            <img
+              src="images/images/inscription1.png"
+              alt="Bannière inscription"
+              onerror="this.style.display = 'none'"
+            /><span class="ph"
+              ><i class="fa-solid fa-image"></i>Bannière inscription<small
+                >images/inscription-banniere.jpg</small
+              ></span
+            >
+          </div>
+          <form class="f">
+            <label>Nom complet</label
+            ><input required placeholder="Ex. Awa Koné" /> <label>Email</label
+            ><input type="email" required placeholder="vous@exemple.com" />
+            <label>Téléphone</label><input type="tel" placeholder="+225 ..." />
+            <label>Univers préféré</label
+            ><select>
+              <option>Bébés et enfants</option>
+              <option>Maison et décoration</option>
+              <option>Fournitures scolaires et bureau</option>
+              <option>Santé et bien-être</option>
+            </select>
+            <div class="row">
+              <button class="btn" type="submit">
+                <i class="fa-solid fa-paper-plane"></i> Je m’inscris
+              </button>
+            </div>
+            <div class="ok">
+              <i class="fa-solid fa-circle-check"></i> Merci ! Votre inscription
+              est bien enregistrée.
+            </div>
+          </form>
+        </div>
+      </section>
+      <div class="cta rv">
+        <h2>Prêt à découvrir nos merveilles ?</h2>
+        <p>Une question ou besoin d’un conseil ? Notre équipe vous répond.</p>
+        <a class="btn" href="contact.html"
+          ><i class="fa-solid fa-envelope"></i> Nous contacter</a
+        >
+      </div>
+    </main>
+    <footer>
+      © 2026 Merveille MultiShop · Bébés &amp; enfants · Maison · Scolaire &amp;
+      bureau · Bien-être
+    </footer>
+    <a class="wa" href="contact.html" aria-label="Contact"
+      ><i class="fa-brands fa-whatsapp"></i
+    ></a>
+    <script src="js/main.js"></script>
+  </body>
+</html>

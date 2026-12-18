@@ -1,0 +1,8 @@
+/* ===== Page fonctionnalités ===== */
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;padding:30px 0}
+.feat:nth-child(even) .slot{order:2}
+.feat .slot{min-height:260px}
+.feat ul{list-style:none;padding:0;margin-top:12px;display:grid;gap:8px}
+.feat li{color:var(--muted)}
+.feat li svg,.feat li i{color:var(--a);margin-right:8px}
+@media(max-width:800px){.feat{grid-template-columns:1fr}.feat:nth-child(even) .slot{order:0}}

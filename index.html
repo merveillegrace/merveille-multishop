@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <title>Accueil Merveille MultiShop</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Merveille MultiShop : bebes et enfants, maison et décoration, fournitures scolaires et bureau, santé et bien-être."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/all.min.js"></script>
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/accueil.css" />
+  </head>
+  <body>
+    <header>
+      <div class="bar">
+        <a class="logo" href="index.html"
+          ><i class="fa-solid fa-gem"></i> Merveille MultiShop</a
+        >
+        <nav>
+          <a href="index.html" class="on">Accueil</a
+          ><a href="boutique.html">Boutique</a
+          ><a href="fonctionnalites.html">Fonctionnalités</a
+          ><a href="inscription.html">Inscription</a
+          ><a href="contact.html">Contact</a>
+        </nav>
+        <a class="cartbtn" href="boutique.html?panier=1" aria-label="Panier"
+          ><i class="fa-solid fa-bag-shopping"></i><b id="cn">0</b></a
+        >
+      </div>
+    </header>
+    <main>
+      <div class="hero">
+        <div
+          class="blob"
+          style="
+            width: 300px;
+            height: 300px;
+            background: var(--p);
+            top: 20px;
+            left: -80px;
+          "
+        ></div>
+        <div
+          class="blob"
+          style="
+            width: 260px;
+            height: 260px;
+            background: var(--a);
+            bottom: 0;
+            right: 0;
+            animation-delay: -4s;
+          "
+        ></div>
+        <div>
+          <span class="tag"
+            ><i class="fa-solid fa-sparkles"></i> Tout pour la famille, au même
+            endroit</span
+          >
+          <h1>Bienvenue chez <span>Merveille MultiShop</span></h1>
+          <p class="lead">
+            Bebes et enfants, maison et decoration, fournitures scolaires et
+            bureau, sante et bien-etre : decouvrez nos produits, comparez les
+            prix et commandez en quelques clics.
+          </p>
+          <div class="row">
+            <a class="btn" href="boutique.html"
+              ><i class="fa-solid fa-cart-shopping"></i> Découvrir la
+              boutique</a
+            ><a class="btn o" href="fonctionnalites.html">Nos atouts</a>
+          </div>
+        </div>
+        <div class="slot big">
+          <img
+            src="images/accueil-hero.jpg"
+            alt="Photo principale"
+            onerror="this.style.display = 'none'"
+          /><span class="ph"
+            ><i class="fa-solid fa-image"></i>
+            <img src="images/images/magasin.avif" alt="">
+            ></span
+          >
+        </div>
+      </div>
+      <section>
+        <h2 class="rv">Nos 4 univers</h2>
+        <p class="sub rv">
+          Quatre rayons penses pour simplifier votre quotidien.
+        </p>
+        <div class="grid cat">
+          <a
+            class="card rv"
+            href="boutique.html?c=bebe"
+            style="text-decoration: none; color: inherit"
+            ><div class="slot">
+              <img
+                src="images/images/bebe3.jpg"
+                alt="Image Bbes et enfants"
+                onerror="this.style.display = 'none'"
+              /><span class="ph"
+                ><i class="fa-solid fa-image"></i>Image Bébés et enfants<small
+                  >images/categorie-bebe.jpg</small
+                ></span
+              >
+            </div>
+            <div class="ic"><i class="fa-solid fa-baby"></i></div>
+            <h3>Bebes et enfants</h3>
+            <p>
+              Vetements, jouets, accessoires et articles de puériculture.
+            </p></a
+          ><a
+            class="card rv"
+            href="boutique.html?c=maison"
+            style="text-decoration: none; color: inherit"
+            ><div class="slot">
+              <img
+                src="images/images/images.jpg"
+                alt="Image Maison et decoration"
+                onerror="this.style.display = 'none'"
+              /><span class="ph"
+                ><i class="fa-solid fa-image"></i>Image Maison et
+                decoration<small>images/categorie-maison.jpg</small></span
+              >
+            </div>
+            <div class="ic"><i class="fa-solid fa-couch"></i></div>
+            <h3>Maison et decoration</h3>
+            <p>Ustensiles, decoration, meubles et accessoires.</p></a
+          ><a
+            class="card rv"
+            href="boutique.html?c=ecole"
+            style="text-decoration: none; color: inherit"
+            ><div class="slot">
+              <img
+                src="images/images/fourniture scolaire.avif"
+                alt="Image Fournitures scolaires et bureau"
+                onerror="this.style.display = 'none'"
+              /><span class="ph"
+                ><i class="fa-solid fa-image"></i>Image Fournitures scolaires et
+                bureau<small>images/categorie-ecole.jpg</small></span
+              >
+            </div>
+            <div class="ic"><i class="fa-solid fa-pencil"></i></div>
+            <h3>Fournitures scolaires et bureau</h3>
+            <p>Cahiers, stylos, sacs, papiers et matériel de bureau.</p></a
+          ><a
+            class="card rv"
+            href="boutique.html?c=sante"
+            style="text-decoration: none; color: inherit"
+            ><div class="slot">
+              <img
+                src="images/images/sante.jpeg"
+                alt="Image Sante et bien-etre"
+                onerror="this.style.display = 'none'"
+              /><span class="ph"
+                ><i class="fa-solid fa-image"></i>Image Santé et bien-être<small
+                  >images/categorie-sante.jpg</small
+                ></span
+              >
+            </div>
+            <div class="ic"><i class="fa-solid fa-spa"></i></div>
+            <h3>Sante et bien-etre</h3>
+            <p>Hygiene, soins du corps et bien-etre non médical.</p></a
+          >
+        </div>
+      </section>
+      <section>
+        <div class="stats rv">
+          <div><b data-n="500">0</b>produits</div>
+          <div><b data-n="4">0</b>univers</div>
+          <div><b data-n="1200">0</b>clients heureux</div>
+          <div><b data-n="24">0</b>h livraison rapide</div>
+        </div>
+      </section>
+      <section>
+        <h2 class="rv">Pourquoi nous choisir ?</h2>
+        <p class="sub rv">
+          Une experience dachat simple, claire et rassurante.
+        </p>
+        <div class="grid">
+          <div class="card rv">
+            <div class="ic"><i class="fa-solid fa-tags"></i></div>
+            <h3>Prix clairs</h3>
+            <p>Tous les prix affiches en FCFA, sans surprise.</p>
+          </div>
+          <div class="card rv">
+            <div class="ic"><i class="fa-solid fa-truck-fast"></i></div>
+            <h3>Livraison rapide</h3>
+            <p>Commande suivie jusqua votre porte.</p>
+          </div>
+          <div class="card rv">
+            <div class="ic"><i class="fa-solid fa-shield-heart"></i></div>
+            <h3>Qualite selectionnee</h3>
+            <p>Des articles choisis avec soin pour toute la famille.</p>
+          </div>
+        </div>
+      </section>
+      <div class="cta rv">
+        <h2>Pret a decouvrir nos merveilles ?</h2>
+        <p>Une question ou besoin un conseil ? Notre equipe vous repond.</p>
+        <a class="btn" href="contact.html"
+          ><i class="fa-solid fa-envelope"></i> Nous contacter</a
+        >
+      </div>
+    </main>
+    <footer>
+      &copy; 2026 Tous droits reserves 2026 Merveille MultiShop Bebes &amp; enfants Maison  Scolaire &amp;
+      bureau Bien-etre
+    </footer>
+    <a class="wa" href="contact.html" aria-label="Contact"
+      ><i class="fa-brands fa-whatsapp"></i
+    ></a>
+    <script src="js/main.js"></script>
+    <script src="js/accueil.js"></script>
+  </body>
+</html>
